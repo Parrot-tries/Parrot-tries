@@ -1,16 +1,16 @@
-## Hi there 👋
+- Hey, I'm Sugat Bhattarai 👋
 
-<!--
-**Parrot-tries/Parrot-tries** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Creative Developer | Web Development | Digital Experiences*
 
-Here are some ideas to get you started:
+-I'm a creative-minded developer who enjoys turning ideas into functional, visually engaging digital experiences. I combine technology, design, and problem-solving to build things that are both useful and enjoyable to interact with.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-A little about me
+- 💻 Interested in web development, UI/UX, and emerging technologies.
+- 🎨 Passionate about clean design and meaningful user experiences.
+- 🔍 Experience in research, communication, and digital content creation.
+- 🚀 Always experimenting, learning, and building new projects.
+
+-Find me here
+🌐 **Portfolio:** https://is.gd/sugat
+
+-Curious mind. Creative approach. Constantly building.
