@@ -2,7 +2,7 @@
 
 Developer focused on web, UI/UX, and local-first tooling that verifies real documents, browser journeys, and repository instructions instead of guessing.
 
-## Featured projects
+# Featured projects
 
 | Project | What it does |
 | --- | --- |
