@@ -2,14 +2,20 @@
 
 Developer focused on web, UI/UX, and local-first tooling that verifies real documents, browser journeys, and repository instructions instead of guessing.
 
-# Featured projects
+## Featured projects
+
+Seven shipped projects, in the order they appear on the portfolio:
 
 | Project | What it does |
 | --- | --- |
-| [ghostcheck](https://github.com/Parrot-tries/ghostcheck) | Repository intelligence for AI coding instructions: compares AGENTS.md, CLAUDE.md, and docs against actual files, manifests, lockfiles, and Git history. |
-| [scriptguard](https://github.com/Parrot-tries/scriptguard) | Multilingual document integrity and publishing QA: Unicode, Devanagari shaping, embedded fonts, PDF structure, text-layer diffs, and visual regression. |
-| [tracezero](https://github.com/Parrot-tries/tracezero) | Evidence-first browser journey verification: real Chromium runs, screenshots, console/network capture, baselines, visual comparisons, and reports. |
-| [Portfolio](https://parrot-tries.github.io/) | Hand-built HTML, CSS, and JavaScript portfolio. |
+| [Echo Forge](https://github.com/Parrot-tries/echoforge) | Local-first Rust workspace history: consent-gated filesystem observer, ignore rules and verified SQLite backups. No network code, no telemetry. |
+| [Trace Zero](https://github.com/Parrot-tries/tracezero) | Evidence-first browser journey verification: real Chromium runs, screenshots, console and network capture, baselines, visual comparisons and reports. |
+| [Signal](https://github.com/Parrot-tries/signal-internet-discovery) | Curated archive of 24 real sites that never make a feed, sorted by territory and by how lost they are. |
+| [Ghostcheck](https://github.com/Parrot-tries/ghostcheck) | Repository intelligence for AI coding instructions: compares AGENTS.md, CLAUDE.md and docs against real files, manifests, lockfiles and Git history. |
+| [Scriptguard](https://github.com/Parrot-tries/scriptguard) | Multilingual document integrity and publishing QA: Unicode, Devanagari shaping, embedded fonts, PDF structure, text-layer diffs and visual regression. |
+| [Lore](https://github.com/Parrot-tries/lore) | Local-first Python wallpaper engine that ages with desktop use: desire paths, coffee rings, dust and moss, kintsugi cracks and an OKLCH signature palette. No network code. |
+| [Round log](https://parrot-tries.github.io/demos/game-stats.html) | Sample season of game rounds in one page: CSS bar chart, switches for score, kills and deaths, and a table that reads the same list. |
+| [Portfolio](https://parrot-tries.github.io/) | Hand-built HTML, CSS and JavaScript portfolio with case studies and measured outcomes for all seven projects. |
 
 ## 🌐 Socials:
 
