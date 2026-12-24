@@ -1,3 +1,5 @@
+![Sugat Bhattarai banner: black poster with cream Fraunces type](assets/banner.png)
+
 # Sugat Bhattarai
 
 **I build fast, accessible websites by hand, then measure them.**
