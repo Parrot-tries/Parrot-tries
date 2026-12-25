@@ -24,6 +24,20 @@ Seven shipped projects, in the order they appear on the [portfolio](https://parr
 
 Case studies, measured outcomes for all seven projects and the full résumé live on the [portfolio](https://parrot-tries.github.io/).
 
+### Measured outcomes
+
+Each figure is a shipped count or test result recorded in the project's own repository:
+
+| Project | Measured outcome |
+| --- | --- |
+| Echo Forge | 91 tests · 5 crates · 2 migrations · 0 telemetry |
+| Trace Zero | 84 tests in 11 files · 15 actions · 5 passing + 2 intentional-failure journeys · 2 / 2 workflows |
+| Signal | 24 signals · 6 territories · 5 classes · 29 QA checks |
+| Ghostcheck | 10 rules · 4 severities · 52 tests in 8 files · 0 model calls |
+| Scriptguard | 9 checks · 270 tests · Devanagari shaping · 0 OCR |
+| Lore | 254 tests · 88% coverage · 5 mechanics · 0 network code |
+| Round log | 28 KB · 20 rounds · 3 metrics · 0 chart libraries |
+
 ## What I work with
 
 - **Front end**: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, semantic and accessible markup.
